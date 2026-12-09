@@ -1,11 +1,11 @@
-## Dominoes 1.0.4
+## Dominoes 1.0.6
 
-The first release on torusapps.com.
-
-A private dominoes game for Android, against the computer or with phones nearby.
-
-- Several rule presets
-- Play the computer, or friends nearby over Wi-Fi or Bluetooth
-- No accounts, no servers, no adverts, no tracking
+- Tap a domino to pick it, then tap a legal end, drop it on one, or press Place
+- Crowded taps and drops now go to the end you meant
+- Clear routes for busy Chicken Foot boards
+- Draw, All Threes, Muggins and Five Up each offer house and published rule presets
+- Tied leaders on the target score play extra deals
+- Faster, safer saving and replays
+- Playing with friends nearby needs every phone on 1.0.6
 
 Download Dominoes.apk below, or from https://torusapps.com/dominoes/
