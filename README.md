@@ -12,9 +12,22 @@
 
 Dominoes has twelve rule sets, from Classic Draw and Block to Fives and Threes, Mexican Train, Chicken Foot and Matador, with computer players, play and pass, a daily puzzle, guided lessons and games with friends nearby over Wi-Fi or Bluetooth. No accounts, no servers.
 
-- Several rule presets
-- Play the computer, or friends nearby over Wi-Fi or Bluetooth
-- No accounts, no servers, no adverts, no tracking
+### The games
+
+- **Block and Draw:** The two everyday games, with a draw-once house rule if you want it.
+- **Scoring games:** All Fives, All Threes, Fives and Threes, Five Up and Muggins.
+- **Matador:** Play to make seven, with complement coaching.
+- **Train games:** Mexican Train and Chicken Foot.
+- **Caribbean Partnership:** Four players in two teams.
+- **Domino Solitaire:** A one-player game, plus a new daily puzzle every day.
+
+### Play and learn
+
+- **Computer players:** Play on your own against the computer.
+- **Play and pass:** Share one phone, with each hand hidden in turn.
+- **Guided lessons:** Scored lessons that teach each game with real positions.
+- **Friends nearby:** Create a room over the same Wi-Fi or hotspot, Wi-Fi Direct or paired Bluetooth.
+- **Share the app:** Send the app to a friend's phone to play together.
 
 ## Download the Dominoes APK
 
